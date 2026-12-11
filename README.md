@@ -85,14 +85,4 @@ Gosto de compartilhar descobertas, aprender com outras pessoas e colaborar em pr
 
 ---
 
-<!-- CALENDARIO-VIVO:INICIO -->
-
-## 🎉 Especial de Dia dos Direitos Humanos
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/d-ribeiro-dev/calendario-vivo-github/main/banners/direitos-humanos.png" alt="Banner de Dia dos Direitos Humanos" width="100%">
-
-</div>
-
-<!-- CALENDARIO-VIVO:FIM -->
+<!-- CALENDARIO-VIVO:INICIO --><!-- CALENDARIO-VIVO:FIM -->
