@@ -6,7 +6,7 @@
 
 <div align="center">
 
-**Tecnologia, criatividade e aprendizado na prática.**
+**Tecnologia, criatividade e soluções digitais.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinara-ribeiro)
 [![GitHub](https://img.shields.io/badge/GitHub-Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d-ribeiro-dev)
@@ -17,11 +17,13 @@
 
 ## ✨ Sobre mim
 
-Sou curiosa por natureza e gosto de aprender construindo.
+Sou curiosa por natureza e gosto de transformar ideias em soluções reais.
 
-Estudo programação, inteligência artificial, análise de dados e automações, transformando ideias em projetos reais. Gosto de investigar problemas, testar possibilidades e compreender como as tecnologias funcionam.
+Minha trajetória reúne experiência em manutenção de dispositivos, diagnóstico técnico, atendimento ao cliente e desenvolvimento de projetos nas áreas de programação, inteligência artificial, análise de dados e automação.
 
-Acredito que criatividade, pensamento crítico e aprendizado contínuo são fundamentais para desenvolver boas soluções.
+Gosto de investigar problemas, explorar possibilidades e compreender como as tecnologias funcionam, sempre buscando soluções criativas, eficientes e bem fundamentadas.
+
+Acredito que criatividade, pensamento crítico, experimentação e melhoria contínua são fundamentais para desenvolver boas soluções.
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -48,20 +50,30 @@ Dashboard interativa para análise de registros de vendas, com indicadores, filt
 
 [![Explorar projeto](https://img.shields.io/badge/Explorar_projeto-181717?style=flat-square&logo=github)](https://github.com/d-ribeiro-dev/porsche-sales-dashboard)
 
-### 🎨 Laboratório Criativo
+### 🎨 Grand Theft Family — Los Santos Stories
 
-Um espaço onde programação, inteligência artificial e criatividade se transformam em experiências práticas.
+Mini HQ digital interativa que combina narrativa, criação visual,
+inteligência artificial e desenvolvimento web. Inclui um estudo
+de caso sobre colaboração humano–IA.
 
-- 🎮 **Grand Theft Family:** mini HQ digital e interativa.
-- 🏢 **Paitech:** empresa fictícia utilizada em experiências de aprendizagem e simulação de atividades profissionais.
+[![Conhecer a HQ](https://img.shields.io/badge/Conhecer_a_HQ-8B5CF6?style=flat-square)](https://d-ribeiro-dev.github.io/mini-hq-grand-theft-family/)
 
-[![Visitar laboratório](https://img.shields.io/badge/Visitar_laboratório-8B5CF6?style=flat-square)](https://d-ribeiro-dev.github.io/laboratorio-criativo/)
+### 🧠 MindForge AI
 
-### 🤖 Desktop Pet
+Sistema experimental de engenharia de agentes voltado à investigação,
+recuperação e validação de falhas de software. Combina inteligência
+artificial, testes automatizados e conhecimento técnico reutilizável.
 
-Um companheiro virtual para a área de trabalho, desenvolvido em Python com Tkinter. Explora animação, interatividade e recursos de produtividade.
+[![Explorar projeto](https://img.shields.io/badge/Explorar_projeto-181717?style=flat-square&logo=github)](https://github.com/d-ribeiro-dev/mindforge-ai)
 
-[![Explorar projeto](https://img.shields.io/badge/Explorar_projeto-181717?style=flat-square&logo=github)](https://github.com/d-ribeiro-dev/desktop-pet)
+### 🌙 Caellum Finance
+
+Assistente financeiro conversacional desenvolvido para explorar
+a integração entre inteligência artificial e Open Finance,
+utilizando MCP e ambientes de demonstração.
+
+[![Explorar projeto](https://img.shields.io/badge/Explorar_projeto-181717?style=flat-square&logo=github)](https://github.com/d-ribeiro-dev/caellum-finance)
+
 
 ### 📅 Calendário Vivo
 
@@ -73,13 +85,14 @@ Automação com GitHub Actions para atualizar conteúdos visuais relacionados a 
 
 ## 💬 Vamos trocar ideias?
 
-Gosto de compartilhar descobertas, aprender com outras pessoas e colaborar em projetos que transformam ideias em soluções.
+Gosto de compartilhar descobertas, trocar experiências
+e colaborar em projetos que transformam ideias em soluções.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dinara_Ribeiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinara-ribeiro)
 
-*Aprender, experimentar, construir e evoluir.*
+*Investigar, experimentar, construir e evoluir.*
 
 </div>
 
