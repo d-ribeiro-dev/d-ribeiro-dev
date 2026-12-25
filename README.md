@@ -98,4 +98,14 @@ e colaborar em projetos que transformam ideias em soluções.
 
 ---
 
-<!-- CALENDARIO-VIVO:INICIO --><!-- CALENDARIO-VIVO:FIM -->
+<!-- CALENDARIO-VIVO:INICIO -->
+
+## 🎉 Especial de Natal
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/d-ribeiro-dev/calendario-vivo-github/main/banners/natal.jpeg" alt="Banner de Natal" width="100%">
+
+</div>
+
+<!-- CALENDARIO-VIVO:FIM -->
